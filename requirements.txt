@@ -1,0 +1,14 @@
+gradio>=4.0
+langchain>=0.3
+langchain-core>=0.3
+langchain-openai>=0.2
+langchain-chroma>=0.1
+langchain-text-splitters>=0.3
+python-dotenv>=1.0
+pandas>=2.0
+torch>=2.0
+transformers>=4.40
+chromadb>=0.5
+pypdf>=4.0
+# PDF 结构化解析为可选增强，缺省时回退 pypdf 提取纯文本
+# unstructured>=0.15

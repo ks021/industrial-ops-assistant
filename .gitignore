@@ -1,0 +1,28 @@
+# 密钥
+.env
+*.env
+
+# Python 环境
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+*.egg-info/
+.ipynb_checkpoints/
+
+# 向量库与模型缓存（可由源码流程重建）
+vector_dbChroma向量库持久化存储/
+processed_data预处理后的文本分块/
+.hf_cache/
+*.sqlite3
+
+# 第三方手册 PDF（版权与体积原因，不入库；需自行放入手册目录）
+data原始数据集/**/*.pdf
+
+# 报告文档
+*.docx
+
+# 系统文件
+.DS_Store
+Thumbs.db
